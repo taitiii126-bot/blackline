@@ -117,3 +117,8 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+===== Sounds =====
+
+All sound effects are recordings from freesound.org under Creative Commons Zero (CC0 1.0, public domain).
+The full list of files is in tools/sounds.md of the project.
