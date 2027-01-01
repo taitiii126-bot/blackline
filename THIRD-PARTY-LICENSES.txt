@@ -120,5 +120,5 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 
 ===== Sounds =====
 
-All sound effects are recordings from freesound.org under Creative Commons Zero (CC0 1.0, public domain).
-The full list of files is in tools/sounds.md of the project.
+The sounds of the first-place ceremony are recordings from freesound.org under Creative Commons Zero (CC0 1.0, public domain).
+Confetti Cannon by Breviceps (458398), Short Crowd Cheer by qubodup (182571), airhorn-short by guitarguy1985 (68999), Real Trumpet Fanfare 2 by qubodup (855458), Retro, Coin 01 by LilMati (402067).
